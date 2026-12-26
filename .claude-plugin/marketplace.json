@@ -1,0 +1,17 @@
+{
+  "name": "matrix-quotes-rain-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: digital rain with twelve lines from The Matrix typed out beside the chat."
+  },
+  "plugins": [
+    {
+      "name": "matrix-quotes-rain-live",
+      "source": "./",
+      "description": "An unofficial fan theme: green digital rain falling into dark water, with twelve lines from The Matrix typed out one at a time beside the chat."
+    }
+  ]
+}

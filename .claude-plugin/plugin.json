@@ -1,0 +1,23 @@
+{
+  "name": "matrix-quotes-rain-live",
+  "version": "0.1.0",
+  "description": "Digital rain with the lines everyone remembers from The Matrix, drawn live on your graphics card. Green code falls like real rain at four distances into dark water, in mirrored katakana, digits, and a few letters, and in the margin left of the chat a quote types itself out a letter at a time behind a block cursor, the way a message comes up on an old green terminal. There are twelve, among them Wake up Neo, The Matrix has you, Follow the white rabbit, There is no spoon, and the red pill and the blue pill. Each stays long enough to read, then lets go: its letters turn back into code and fall away into the rain. The rain is dimmed behind the words so they stay easy to read. Move the pointer and the rain parts around it and lights up, and press to send a wave through it and let the quote go, so the next one comes. With quiet sound: soft rain, a low hum, glassy drops, and faint key ticks. This is an unofficial fan theme. It is not affiliated with or endorsed by the makers of the film, and nothing from the film is in it but the quoted lines.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/matrix-quotes-rain-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "digital-rain",
+    "code-rain",
+    "quotes",
+    "green",
+    "terminal",
+    "live"
+  ],
+  "repository": "https://github.com/claudefoliothemes/matrix-quotes-rain-live"
+}
